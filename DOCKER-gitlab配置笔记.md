@@ -22,3 +22,7 @@ https://docs.gitlab.com/omnibus/docker/README.html
 
 `gitlab/gitlab-ce:latest` 
 
+# 进入容器
+
+`docker exec -it gitlab-ce bash`
+
