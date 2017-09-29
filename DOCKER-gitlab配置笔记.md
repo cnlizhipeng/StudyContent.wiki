@@ -26,3 +26,8 @@ https://docs.gitlab.com/omnibus/docker/README.html
 
 `docker exec -it gitlab-ce bash`
 
+# 重设密码
+
+http://docs.gitlab.com/ce/security/reset_root_password.html
+
+
