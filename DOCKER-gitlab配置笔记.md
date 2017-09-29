@@ -1,4 +1,8 @@
-**配置语句**
+# 官方教程
+
+https://docs.gitlab.com/omnibus/docker/README.html
+
+# 配置语句
 
 sudo docker run --detach \
     --hostname gitlab.example.com \
