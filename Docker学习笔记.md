@@ -6,9 +6,14 @@
 
 # DOCKER安装
 **安装**
+
 `yum install docker`
+
 **设置阿里云DOCKER加速器**
+
 网址：https://cr.console.aliyun.com/
+
+pt4x96lu
 
 命令行内容：
 `sudo mkdir -p /etc/docker`
