@@ -47,3 +47,9 @@ pt4x96lu
 `systemctl start docker#启动服务`
 
 `systemctl enable docker #加入启动项`
+
+# DOCKER-COMPOSE安装
+
+使用PIP安装
+
+`pip install docker-compose`
