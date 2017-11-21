@@ -35,3 +35,15 @@ pt4x96lu
 `sudo systemctl daemon-reload`
 
 `sudo systemctl restart docker`
+
+# DOCKER下载包安装
+
+ 寻找stable版本： https://download.docker.com/linux/centos/7/x86_64/stable/Packages/
+
+使用wget下载软件包
+
+使用 `sudo yum install /path/to/package.rpm` 安装软件
+
+`systemctl start docker#启动服务`
+
+`systemctl enable docker #加入启动项`
